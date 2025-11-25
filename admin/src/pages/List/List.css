@@ -1,0 +1,42 @@
+.list-table-format {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 0.5fr;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+}
+
+.list-empty {
+  text-align: center;
+  padding: 20px;
+  color: #6d6d6d;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.list-table-format.title {
+    background-color: #f9f9f9;
+}
+
+.list-table-format:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.list-table-format img {
+    width: 50px;
+}
+
+.list-table-format .remove:hover {
+    color: #4a4a4a;
+    transform: translateY(-2px);
+    transition: 0.2s ease;
+}
+
+@media (max-width:600px) {
+    .list-table-format {
+        grid-template-columns: 1fr 3fr 1fr;
+        gap: 15px;
+    }
+}
